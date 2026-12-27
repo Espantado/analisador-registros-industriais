@@ -1,6 +1,6 @@
 # Lista 4 — Analisador de Registros de Máquina Industrial
 
-Projeto escrito em **linguagem C** (exercício da disciplina AP2-PC).
+Projeto escrito em **linguagem C**.
 
 ## O que o programa faz
 Lê 10 valores inteiros (registros de uma máquina industrial) e oferece análises em cima
